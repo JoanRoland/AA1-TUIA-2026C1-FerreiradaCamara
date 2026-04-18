@@ -1,0 +1,11 @@
+pip install geopy
+pip install scikit-learn
+pip install plotly
+pip install seaborn
+pip install pandas
+pip install -U nbformat
+
+pip install statsmodels
+
+
+
